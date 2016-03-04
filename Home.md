@@ -7,3 +7,4 @@ Page list
   * [memset](memset)
   * [In place image conversion](Image Inplace conversion)
 * [Conversion](Conversion)
+* [Operations](Operations)
