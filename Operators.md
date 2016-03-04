@@ -1,13 +1,21 @@
+#Operators
+
+Usual arithmetic operators:
+
 
 ```c++
+    ::color::rgb<double> a{ ::color::constant::orange{} };
+    ::color::rgb<double> b{ ::color::constant::gold{} };
+    ::color::rgb<double> r;
+
    
-   u32a = u32b + u32c;
-   u32a = u32b - u32c;
-   u32a = 0.5 * u32c;
-   u32a = u32c * 0.5;
-   u32a = u32c / 0.5;
-   u32a += u32b;
-   u32a -= u32b;
-   u32a /= 0.5;
-   u32a *= 0.5;
+    r = a + b;
+    r = a - b;
+    r = 0.5 * b;
+    r = a * 0.5;
+    r = a / 0.5;
+    r += a;
+    r -= b;
+    r /= 0.5;
+    r *= 0.5;
 ```
