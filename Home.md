@@ -1,3 +1,6 @@
 Welcome to the color wiki!
 
-[Construction](Construction)
+Page list
+
+* [Construction](Construction)
+* [memset](memset)
