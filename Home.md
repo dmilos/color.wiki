@@ -9,3 +9,4 @@ Page list
 * [Conversion](Conversion)
 * [Operations](Operations)
 * [Operators](Operators)
+* [Blend](Blend)
