@@ -7,4 +7,4 @@ Blank image with gray:
   ::color::rgb< std::uint8_t > *r = reinterpret_cast< ::color::rgb< std::uint8_t > * >( image.data() );
 ```
 
-By design of ::color::rgb< std::uint8_t > it is guarantee that this type store ONLY three consecutive std::uint8_t in memory so above reinterpret_cast is safe to perform.
+By design of `::color::rgb< std::uint8_t >` it is guarantee that this type store ONLY three consecutive `std::uint8_t` in memory so above reinterpret_cast is safe to perform.
