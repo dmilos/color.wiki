@@ -8,3 +8,4 @@ Page list
   * [In place image conversion](Image Inplace conversion)
 * [Conversion](Conversion)
 * [Operations](Operations)
+* [Operators](Operators)
