@@ -3,5 +3,7 @@
 Page list
 
 * [Construction](Construction)
-* [memset](memset)
+* Tips & Tricks
+  * [memset](memset)
+  * [Inplace](Image Inplace conversion)
 * [Conversion](Conversion)
