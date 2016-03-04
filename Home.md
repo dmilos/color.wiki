@@ -5,5 +5,5 @@ Page list
 * [Construction](Construction)
 * Tips & Tricks
   * [memset](memset)
-  * [Inplace](Image Inplace conversion)
+  * [In place image conversion](Image Inplace conversion)
 * [Conversion](Conversion)
