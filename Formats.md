@@ -19,8 +19,8 @@ Internal memory representation of color can vary from format to format
 - Use std::uint8_t, std::uint16_t, std::uint32_t or std::uint64_t as data container
 
     ~~~c++ 
-::color::rgb<::color::type::split233_t>      a; // Container: std::uint8_t, lowest 2 - red, 3 - green, highest 3 - blue
-::color::rgb<::color::type::split422_t> b; // Container: std::uint8_t, lowest 4 - red, 2 - green, highest 2 - blue
+::color::rgb<::color::type::split233_t> a; // Container: std::uint8_t,  lowest 2 - red, 3 - green, highest 3 - blue
+::color::rgb<::color::type::split422_t> b; // Container: std::uint8_t,  lowest 4 - red, 2 - green, highest 2 - blue
 ::color::rgb<::color::type::split556_t> c; // Container: std::uint16_t, lowest 5 - red, 5 - green, highest 6 - blue
 
 ~~~
