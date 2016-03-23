@@ -3,7 +3,7 @@ Internal memory representation of color can vary from format to format
 
 - Three consecutive std::uint8_t, std::uint16_t, ...
 
-    By design there is guarantee that representation of color will be three consecutive requested types
+    By design there is guarantee that representation of color in memory will be three consecutive requested types
 
     ~~~c++ 
 ::color::rgb<std::uint8_t>  a; //!< Component: std::uint8_t, first is red, then green and blue at the end.
