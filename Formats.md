@@ -20,8 +20,8 @@ Internal memory representation of color can vary from format to format
 
     ~~~c++ 
 ::color::rgb<::color::type::split233_t>      a; // Container: std::uint8_t, lowest 2 - red, 3 - green, highest 3 - blue
-::color::rgb<::color::type::split422_t> b; // Container: std::uint8_t, lowest 4 - hue, 2 - saturation, highest  2 - lightness
-::color::rgb<::color::type::split556_t> c; // Container: std::uint16_t, lowest 5 - y, 5 - u, highest  6 - v
+::color::rgb<::color::type::split422_t> b; // Container: std::uint8_t, lowest 4 - red, 2 - green, highest 2 - blue
+::color::rgb<::color::type::split556_t> c; // Container: std::uint16_t, lowest 5 - red, 5 - green, highest 6 - blue
 
 ~~~
 
