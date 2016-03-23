@@ -10,3 +10,4 @@ Page list
 * [Operations](Operations)
 * [Operators](Operators)
 * [Blend](Blend)
+* [Formats](Formats)
