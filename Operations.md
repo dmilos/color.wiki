@@ -5,10 +5,10 @@
     ::color::rgb<double> b{ ::color::constant::gold{} };
     ::color::rgb<double> r;
 
-    // equivalent but faster r = 0.6*a + (1-0.6)*b
+    // equivalent to r = 0.6*a + (1-0.6)*b, but faster 
     ::color::operation::convex( r, a, 0.6 , b );
 
-    // equivalent but faster r = 0.2*a + 0.4*b
+    // equivalent to r = 0.2*a + 0.4*b, but faster 
     ::color::operation::combine( r, 0.2, a, 0.4 , b );
 
     // inversion
