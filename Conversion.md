@@ -1,6 +1,6 @@
 # Conversion
 
-All conversion use `operator=`.
+All conversions use `operator=`.
 
 Example:
   ```c++
