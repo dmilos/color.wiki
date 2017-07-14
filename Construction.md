@@ -11,13 +11,13 @@ Construction:
   * `color::hsyuv<long double>  c7;`
 
 * by constant:
-  * `color::hsl<std::uint8_t>   c1( ::color::constant::lavender{} );`
-  * `color::hsl<std::uint16_t>  c2( ::color::constant::lavender{} );`
-  * `color::hsl<std::uint32_t>  c3( ::color::constant::lavender{} );`
-  * `color::hsl<std::uint64_t>  c4( ::color::constant::lavender{} );`
-  * `color::hsl<float>          c5( ::color::constant::lavender{} );`
-  * `color::hsl<double>         c6( ::color::constant::lavender{} );`
-  * `color::hsl<long double>    c7( ::color::constant::lavender{} );`
+  * `color::hsl<std::uint8_t>   c1( ::color::constant::lavender_t{} );`
+  * `color::hsl<std::uint16_t>  c2( ::color::constant::lavender_t{} );`
+  * `color::hsl<std::uint32_t>  c3( ::color::constant::lavender_t{} );`
+  * `color::hsl<std::uint64_t>  c4( ::color::constant::lavender_t{} );`
+  * `color::hsl<float>          c5( ::color::constant::lavender_t{} );`
+  * `color::hsl<double>         c6( ::color::constant::lavender_t{} );`
+  * `color::hsl<long double>    c7( ::color::constant::lavender_t{} );`
 
 * by list
   * `color::rgb<std::uint8_t>   c1( { 7, 6 , 3} );`
