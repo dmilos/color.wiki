@@ -3,7 +3,7 @@
 In-place conversion of image in RGB model to HSV model
 
 ```c++
-  typedef std::array< double, 3 > array3d_t;
+  typedef std::array< double, 3 > array3d_t; //!< Common neutral/memory representation type.
   typedef ::color::rgb<double> rgb_t;
   typedef ::color::hsv<double> hsv_t;
 
