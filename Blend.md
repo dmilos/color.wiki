@@ -4,8 +4,8 @@
 Blend two color by respecting their alpha channels:
 
 ```c++
-  ::color::rgba<double> a{ ::color::constant::orange{} };
-  ::color::rgba<double> b{ ::color::constant::lime{} };
+  ::color::rgba<double> a{ ::color::constant::orange_t{} };
+  ::color::rgba<double> b{ ::color::constant::lime_t{} };
   ::color::rgba<double> r;
 
   ::color::set::alpha( a, 0.5 );
