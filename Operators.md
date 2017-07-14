@@ -1,11 +1,11 @@
-#Operators
+# Operators
 
 Usual arithmetic operators:
 
 
 ```c++
-    ::color::rgb<double> a{ ::color::constant::orange{} };
-    ::color::rgb<double> b{ ::color::constant::gold{} };
+    ::color::rgb<double> a{ ::color::constant::orange_t{} };
+    ::color::rgb<double> b{ ::color::constant::gold_t{} };
     ::color::rgb<double> r;
 
    
