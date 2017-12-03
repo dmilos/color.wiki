@@ -11,3 +11,4 @@ Page list
 * [Operators](Operators)
 * [Blend](Blend)
 * [Formats](Formats)
+* [Distance between two colors](Distance between two colors)
